@@ -1,12 +1,12 @@
-# Code Convention 
+# Code Convention
 
-우리는 [Airbnb JavaScript 스타일 가이드](https://github.com/ParkSB/javascript-style-guide)를 따릅니다.  
+우리는 [[Airbnb JavaScript 스타일 가이드](https://github.com/ParkSB/javascript-style-guide)](https://github.com/ParkSB/javascript-style-guide)를 따릅니다.
+
 모든 구성 요소는 유지보수성과 확장성을 고려해 도메인 단위로 모듈화합니다.
-
 
 ## 📁 프로젝트 폴더 구조
 
-```
+```java
 src/
 ├── api/           # Axios 인스턴스 및 API 호출 함수 (요청/응답 분리)
 ├── assets/        # 이미지, 폰트 등 정적 자산
@@ -26,12 +26,12 @@ src/
 ├── styles/        # 글로벌 스타일, 테마, Tailwind 설정
 ├── types/         # 전역 및 도메인별 타입 정의
 ├── utils/         # 유틸 함수 및 헬퍼 모듈
+
 ```
 
-- **폴더/파일 명명**: `kebab-case`  
-- **index 파일** 사용: 하나의 컴포넌트/모듈 내 대표 파일은 `index.ts(x)`로 설정  
+- **폴더/파일 명명**: `kebab-case`
+- **index 파일** 사용: 하나의 컴포넌트/모듈 내 대표 파일은 `index.ts(x)`로 설정
 - **import 경로**: 절대 경로(alias: `@`) 사용, 같은 폴더는 상대 경로
-
 
 ## 🧩 Zustand 상태 관리
 
@@ -53,8 +53,8 @@ export const useAuthStore = create<AuthState>((set) => ({
   login: () => set({ isLoggedIn: true }),
   logout: () => set({ isLoggedIn: false }),
 }));
-```
 
+```
 
 ## 🔗 React Query 데이터 패칭
 
@@ -68,8 +68,8 @@ import { getUser } from '@/api/userApi';
 
 export const useUserQuery = (userId: string) =>
   useQuery(['user', userId], () => getUser(userId));
-```
 
+```
 
 ## 📡 API 통신 (Axios)
 
@@ -87,6 +87,7 @@ const axiosInstance = axios.create({
 });
 
 export default axiosInstance;
+
 ```
 
 ### API 함수 예시
@@ -99,8 +100,8 @@ export const getUser = async (userId: string) => {
   const response = await axiosInstance.get(`/users/${userId}`);
   return response.data;
 };
-```
 
+```
 
 ## 📄 타입 정의
 
@@ -114,6 +115,7 @@ export interface User {
   name: string;
   email: string;
 }
+
 ```
 
 ```tsx
@@ -127,15 +129,15 @@ interface Props {
 export default function Layout({ children, className, onClick }: Props) {
   return <main className={className} onClick={onClick}>{children}</main>;
 }
-```
 
+```
 
 ## 🎨 스타일링
 
 - 전역 스타일은 `styles/` 폴더에서 관리
 - 컴포넌트 스타일은 `buttonVariants.ts` 또는 `.module.css`로 구성
 
-```ts
+```tsx
 // components/Button/buttonVariants.ts
 import { cva } from 'class-variance-authority';
 
@@ -155,10 +157,11 @@ export const buttonVariants = cva('inline-flex items-center justify-center', {
     size: 'sm',
   },
 });
+
 ```
 
 ## ✅ 기타 규칙
 
 - import는 절대경로(`@/`) 사용
-- env 값은 `.env`에 설정하고 `.env.example`도 같이 관리
-- 모든 PR은 Lint, Format, 테스트 통과 후 진행
+- env 값은 `.env`에 설정하고 절대 Github등의 공개된 공간에 올리지 않도록 관리
+- 모든 PR은 Lint, Format, husky 및 빌드 워크플로우 테스트 통과 후 진행됨
