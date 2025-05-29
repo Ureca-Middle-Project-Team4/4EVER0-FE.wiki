@@ -1,6 +1,6 @@
 # Code Convention
 
-우리는 [[Airbnb JavaScript 스타일 가이드](https://github.com/ParkSB/javascript-style-guide)](https://github.com/ParkSB/javascript-style-guide)를 따릅니다.
+우리는 [Airbnb JavaScript 스타일 가이드](https://github.com/ParkSB/javascript-style-guide)를 따릅니다.
 
 모든 구성 요소는 유지보수성과 확장성을 고려해 도메인 단위로 모듈화합니다.
 
