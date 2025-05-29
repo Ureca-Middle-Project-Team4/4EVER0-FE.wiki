@@ -1,7 +1,7 @@
 
 <h1>Github Convention</h1>
 
-<h3>✅ Git Commit Message Convention</h3>
+<h3>Git Commit Message Convention</h3>
 <p><strong>참고:</strong> <a href="https://gist.github.com/stephenparish/9941e89d80e2bc58a153">AngularJS Git Commit Message Conventions</a><br>
 <strong>형식:</strong> <code inline="">태그(영어 대문자): 설명(한글)</code></p>
 
@@ -32,11 +32,9 @@ Docs | 문서 수정 및 README 갱신 등
 </li>
 </ul>
 <hr>
-<p>필요 시 예시와 함께 각 항목별 추가 설명도 도와드릴 수 있어요.</p></body></html>다음은 깃헙 커밋, 브랜치, PR 규칙을 보기 좋게 정리한 마크다운입니다:
 
----
 
-### ✅ Git Commit Message Convention
+### Git Commit Message Convention
 
 **참고:** [[AngularJS Git Commit Message Conventions](https://gist.github.com/stephenparish/9941e89d80e2bc58a153)](https://gist.github.com/stephenparish/9941e89d80e2bc58a153)
 **형식:** `태그(영어 대문자): 설명(한글)`
@@ -73,3 +71,5 @@ Docs | 문서 수정 및 README 갱신 등
 * PR은 코드 리뷰 후 **approve** 받은 뒤에 merge
 * `main`, `dev` 브랜치는 **반드시 PR을 통해서만** push 가능 (protection 설정)
 * 커밋 메시지, 브랜치 네이밍 규칙을 지켜야 함
+
+
