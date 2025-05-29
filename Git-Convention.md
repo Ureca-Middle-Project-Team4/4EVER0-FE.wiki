@@ -1,37 +1,46 @@
-## ✅ Git Commit Message Convention
+<h2>✅ Git Commit Message Convention</h2>
+<blockquote>
+<p><strong>형식:</strong> <code inline="">type: [JIRA-ID] 커밋 메시지 (한글)</code><br>
+단, <strong>JIRA ID는 브랜치명에서 자동으로 추출되어 커밋 메시지에 삽입되므로, 직접 작성하지 않아도 됩니다.</strong></p>
+</blockquote>
+<p>예시:</p>
+<pre><code class="language-bash">feat: [EVER-15] 로그인 페이지 추가
+fix: [EVER-23] 비밀번호 검증 오류 수정
+</code></pre>
 
-**참고:** [AngularJS Git Commit Message Conventions](https://gist.github.com/stephenparish/9941e89d80e2bc58a153)  
-**형식:** `태그(영어 대문자): 설명(한글)`
-
-| 태그     | 설명                         |
-|----------|------------------------------|
-| Feat     | 없던 파일 생성, 초기 세팅    |
-| Update   | 새로운 기능 추가             |
-| Fix      | 버그 수정 또는 코드 수정     |
-| Refactor | 코드 리팩토링                |
-| Move     | 파일 이동 또는 정리          |
-| Delete   | 기능 또는 파일 삭제          |
-| Test     | 테스트 코드 작성             |
-| Style    | CSS 관련 작업                |
-| Docs     | 문서 수정 및 README 갱신 등  |
+태그 | 설명
+-- | --
+feat | 새로운 기능 추가
+update | 기존 기능 개선 또는 확장
+fix | 버그 수정 또는 기능 보완
+refactor | 코드 리팩토링 (기능 변화 없음)
+move | 코드/파일 이동 또는 정리
+delete | 기능 또는 코드/파일 삭제
+test | 테스트 코드 작성 또는 수정
+style | CSS/스타일 관련 작업
+docs | 문서 및 주석 추가/수정
+chore | 기타 작업 (빌드, 설정 등)
 
 
-## 🌿 Branch Naming Convention
+<h2>🔀 Pull Request (PR) Rule</h2>
+<ul>
+<li>
+<p>PR은 반드시 코드 리뷰 후 <code inline="">Approve</code> 받은 뒤에 merge</p>
+</li>
+<li>
+<p><code inline="">main</code>, <code inline="">dev</code> 브랜치는 <strong>직접 push 금지</strong>, <strong>PR을 통해서만 병합</strong></p>
+</li>
+<li>
+<p>PR 제목은 커밋 메시지 컨벤션을 따를 것</p>
+</li>
+<li>
+<p>커밋 메시지 및 브랜치 네이밍 규칙 필수 준수</p>
+</li>
+</ul>
 
-**형식:** `kebab-case`
-
-
-| 브랜치 타입     | 설명                               | 예시                           |
-|------------------|------------------------------------|--------------------------------|
-| main             | 배포 가능한 상태만 관리             | `main`                         |
-| dev              | 배포 전 통합 개발 브랜치            | `dev`                          |
-| feature          | 신규 기능 개발 (Jira 이슈 포함)     | `feature/EVER-4-login`         |
-| fix              | 버그 수정 (Jira 이슈 포함)          | `fix/EVER-5-user-api-crash`    |
-| refactor         | 코드 리팩토링 (기능 변화 없음)      | `refactor/EVER-6-auth-cleanup` |
-| hotfix           | 긴급 배포용 치명적 오류 수정        | `hotfix/EVER-7-token-expired`  |
-
-## 🔀 Pull Request (PR) Rule
-
-- PR은 코드 리뷰 후 approve 받은 뒤 merge  
-- `main`, `dev` 브랜치는 PR을 통해서만 push 가능  
-- 커밋 메시지 및 브랜치 네이밍 규칙 필수 준수
+<h2>🧠 참고</h2>
+<blockquote>
+<p>✅ 커밋 메시지에 <code inline="">[JIRA-ID]</code>는 직접 쓰지 않아도 됩니다.<br>
+브랜치 이름에 <code inline="">EVER-15</code>처럼 이슈 ID가 포함되어 있다면,<br>
+<strong>커밋 시 자동으로 <code inline="">[EVER-15]</code>가 메시지에 삽입됩니다</strong> (예: <code inline="">feat: [EVER-15] ~</code>).</p>
+</blockquote>
