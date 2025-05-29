@@ -1,39 +1,3 @@
-
-<h1>Github Convention</h1>
-
-<h3>Git Commit Message Convention</h3>
-<p><strong>참고:</strong> <a href="https://gist.github.com/stephenparish/9941e89d80e2bc58a153">AngularJS Git Commit Message Conventions</a><br>
-<strong>형식:</strong> <code inline="">태그(영어 대문자): 설명(한글)</code></p>
-
-태그 | 설명
--- | --
-Feat | 없던 파일 생성, 초기 세팅
-Update | 새로운 기능 추가
-Fix | 버그 수정 또는 코드 수정
-Refactor | 코드 리팩토링
-Move | 파일 이동 또는 정리
-Delete | 기능 또는 파일 삭제
-Test | 테스트 코드 작성
-Style | CSS 관련 작업
-Docs | 문서 수정 및 README 갱신 등
-
-
-<hr>
-<h3>🔀 Pull Request (PR) Rule</h3>
-<ul>
-<li>
-<p>PR은 코드 리뷰 후 <strong>approve</strong> 받은 뒤에 merge</p>
-</li>
-<li>
-<p><code inline="">main</code>, <code inline="">dev</code> 브랜치는 <strong>반드시 PR을 통해서만</strong> push 가능 (protection 설정)</p>
-</li>
-<li>
-<p>커밋 메시지, 브랜치 네이밍 규칙을 지켜야 함</p>
-</li>
-</ul>
-<hr>
-
-
 ### Git Commit Message Convention
 
 **참고:** [[AngularJS Git Commit Message Conventions](https://gist.github.com/stephenparish/9941e89d80e2bc58a153)](https://gist.github.com/stephenparish/9941e89d80e2bc58a153)
