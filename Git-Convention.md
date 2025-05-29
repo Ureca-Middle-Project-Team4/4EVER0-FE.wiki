@@ -1,4 +1,4 @@
-# Github Convention
+# Git Convention
 
 ### ✅ Git Commit Message Convention
 
