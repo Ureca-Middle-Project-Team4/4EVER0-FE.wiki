@@ -20,14 +20,15 @@
 
 **형식:** `kebab-case`
 
-| 브랜치명      | 설명                           | 예시                    |
-|---------------|--------------------------------|-------------------------|
-| main          | 배포 가능한 상태만 관리         |                         |
-| dev           | 배포 전 개발 브랜치            |                         |
-| feature       | 기능 개발, 완료 후 dev로 merge | `feature/#1-login`      |
-| refactor/fix  | 기능 수정 또는 버그 수정        | `refactor/#4-user-api`  |
-| hotfix        | 배포 후 치명적 버그 수정        | `hotfix/fix-login-error`|
 
+| 브랜치 타입     | 설명                               | 예시                           |
+|------------------|------------------------------------|--------------------------------|
+| main             | 배포 가능한 상태만 관리             | `main`                         |
+| dev              | 배포 전 통합 개발 브랜치            | `dev`                          |
+| feature          | 신규 기능 개발 (Jira 이슈 포함)     | `feature/EVER-4-login`         |
+| fix              | 버그 수정 (Jira 이슈 포함)          | `fix/EVER-5-user-api-crash`    |
+| refactor         | 코드 리팩토링 (기능 변화 없음)      | `refactor/EVER-6-auth-cleanup` |
+| hotfix           | 긴급 배포용 치명적 오류 수정        | `hotfix/EVER-7-token-expired`  |
 
 ## 🔀 Pull Request (PR) Rule
 
