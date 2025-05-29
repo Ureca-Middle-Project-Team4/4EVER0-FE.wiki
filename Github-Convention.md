@@ -1,0 +1,38 @@
+# Github Convention
+
+### ✅ Git Commit Message Convention
+
+**참고:** [AngularJS Git Commit Message Conventions](https://gist.github.com/stephenparish/9941e89d80e2bc58a153)  
+**형식:** `태그(영어 대문자): 설명(한글)`
+
+| 태그     | 설명                         |
+|----------|------------------------------|
+| Feat     | 없던 파일 생성, 초기 세팅    |
+| Update   | 새로운 기능 추가             |
+| Fix      | 버그 수정 또는 코드 수정     |
+| Refactor | 코드 리팩토링                |
+| Move     | 파일 이동 또는 정리          |
+| Delete   | 기능 또는 파일 삭제          |
+| Test     | 테스트 코드 작성             |
+| Style    | CSS 관련 작업                |
+| Docs     | 문서 수정 및 README 갱신 등  |
+
+
+### 🌿 Branch Naming Convention
+
+**형식:** `kebab-case`
+
+| 브랜치명      | 설명                           | 예시                    |
+|---------------|--------------------------------|-------------------------|
+| main          | 배포 가능한 상태만 관리         |                         |
+| dev           | 배포 전 개발 브랜치            |                         |
+| feature       | 기능 개발, 완료 후 dev로 merge | `feature/#1-login`      |
+| refactor/fix  | 기능 수정 또는 버그 수정        | `refactor/#4-user-api`  |
+| hotfix        | 배포 후 치명적 버그 수정        | `hotfix/fix-login-error`|
+
+
+### 🔀 Pull Request (PR) Rule
+
+- PR은 코드 리뷰 후 approve 받은 뒤 merge  
+- `main`, `dev` 브랜치는 PR을 통해서만 push 가능  
+- 커밋 메시지 및 브랜치 네이밍 규칙 필수 준수
