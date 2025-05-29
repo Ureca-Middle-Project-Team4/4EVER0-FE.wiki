@@ -1,6 +1,4 @@
-# Git Convention
-
-### ✅ Git Commit Message Convention
+## ✅ Git Commit Message Convention
 
 **참고:** [AngularJS Git Commit Message Conventions](https://gist.github.com/stephenparish/9941e89d80e2bc58a153)  
 **형식:** `태그(영어 대문자): 설명(한글)`
@@ -18,7 +16,7 @@
 | Docs     | 문서 수정 및 README 갱신 등  |
 
 
-### 🌿 Branch Naming Convention
+## 🌿 Branch Naming Convention
 
 **형식:** `kebab-case`
 
@@ -31,7 +29,7 @@
 | hotfix        | 배포 후 치명적 버그 수정        | `hotfix/fix-login-error`|
 
 
-### 🔀 Pull Request (PR) Rule
+## 🔀 Pull Request (PR) Rule
 
 - PR은 코드 리뷰 후 approve 받은 뒤 merge  
 - `main`, `dev` 브랜치는 PR을 통해서만 push 가능  
